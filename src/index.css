@@ -1,5 +1,9 @@
+@import "./anchor.css";
 @import "./animate.css";
 @import "./drag.css";
+@import "./render.css";
 @import "./slot.css";
 @import "./svg.css";
+@import "./text.css";
+@import "./timeline.css";
 @import "./variants.css";

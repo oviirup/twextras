@@ -1,0 +1,22 @@
+@utility content-visibility-* {
+  content-visibility: --value("auto", "hidden", "visible", [*]);
+}
+
+@utility intrinsic-size-* {
+  contain-intrinsic-size: calc(--value(integer) * var(--spacing));
+  contain-intrinsic-size: --value("none", [*]);
+}
+
+/* `auto` reuses the last rendered size once the element has been painted */
+@utility intrinsic-size-auto-* {
+  contain-intrinsic-size: auto calc(--value(integer) * var(--spacing));
+  contain-intrinsic-size: auto --value([*]);
+}
+
+@utility overflow-anchor-* {
+  overflow-anchor: --value("auto", "none", [*]);
+}
+
+@utility print-color-adjust-* {
+  print-color-adjust: --value("exact", "economy", [*]);
+}

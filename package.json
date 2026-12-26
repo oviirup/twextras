@@ -8,10 +8,14 @@
   "type": "module",
   "exports": {
     ".": "./dist/index.css",
+    "./anchor": "./dist/anchor.css",
     "./animate": "./dist/animate.css",
     "./drag": "./dist/drag.css",
+    "./render": "./dist/render.css",
     "./slot": "./dist/slot.css",
     "./svg": "./dist/svg.css",
+    "./text": "./dist/text.css",
+    "./timeline": "./dist/timeline.css",
     "./variants": "./dist/variants.css",
     "./cn.config": "./dist/cn.config.js",
     "./package.json": "./package.json"

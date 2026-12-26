@@ -13,3 +13,13 @@
 @custom-variant data-active (&:where([data-active]:not([data-active="false"])));
 @custom-variant data-orientation-horizontal (&:where([data-orientation="horizontal"]));
 @custom-variant data-orientation-vertical (&:where([data-orientation="vertical"]));
+
+/* native element states */
+
+@custom-variant modal (&:modal);
+@custom-variant playing (&:playing);
+@custom-variant paused (&:paused);
+@custom-variant seeking (&:seeking);
+@custom-variant buffering (&:buffering);
+@custom-variant stalled (&:stalled);
+@custom-variant muted (&:muted);

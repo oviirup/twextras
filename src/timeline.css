@@ -1,0 +1,57 @@
+@utility timeline-* {
+  animation-timeline: --value("auto", "none", [*]);
+}
+
+@utility timeline-scroll {
+  animation-timeline: scroll();
+}
+
+@utility timeline-scroll-x {
+  animation-timeline: scroll(x);
+}
+
+@utility timeline-view {
+  animation-timeline: view();
+}
+
+@utility timeline-view-x {
+  animation-timeline: view(x);
+}
+
+@utility timeline-scope-* {
+  timeline-scope: --value("none", [*]);
+}
+
+@utility animation-range-* {
+  animation-range: --value(
+    "normal",
+    "cover",
+    "contain",
+    "entry",
+    "exit",
+    "entry-crossing",
+    "exit-crossing",
+    [*]
+  );
+}
+
+@utility scroll-timeline-name-* {
+  scroll-timeline-name: --value("none", [*]);
+}
+
+@utility scroll-timeline-axis-* {
+  scroll-timeline-axis: --value("block", "inline", "x", "y", [*]);
+}
+
+@utility view-timeline-name-* {
+  view-timeline-name: --value("none", [*]);
+}
+
+@utility view-timeline-axis-* {
+  view-timeline-axis: --value("block", "inline", "x", "y", [*]);
+}
+
+@utility view-timeline-inset-* {
+  view-timeline-inset: calc(--value(integer) * var(--spacing));
+  view-timeline-inset: --value("auto", [*]);
+}

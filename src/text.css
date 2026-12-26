@@ -1,0 +1,48 @@
+@utility trim-* {
+  text-box-trim: --value("none", [*]);
+}
+
+@utility trim-both {
+  text-box-trim: trim-both;
+}
+
+@utility trim-start {
+  text-box-trim: trim-start;
+}
+
+@utility trim-end {
+  text-box-trim: trim-end;
+}
+
+@utility text-box-edge-* {
+  text-box-edge: --value("auto", "text", [*]);
+}
+
+@utility text-box-edge-cap {
+  text-box-edge: cap alphabetic;
+}
+
+@utility text-box-edge-ex {
+  text-box-edge: ex alphabetic;
+}
+
+@utility text-stable {
+  text-wrap: stable;
+}
+
+@utility text-autospace-* {
+  text-autospace: --value("normal", "no-autospace", [*]);
+}
+
+@utility decoration-inset-* {
+  text-decoration-inset: calc(--value(integer) * var(--spacing));
+  text-decoration-inset: --value("auto", [*]);
+}
+
+@utility hyphenate-limit-* {
+  hyphenate-limit-chars: --value("auto", integer, [*]);
+}
+
+@utility font-size-adjust-* {
+  font-size-adjust: --value("none", "from-font", number, [*]);
+}

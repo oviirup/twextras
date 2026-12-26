@@ -1,0 +1,58 @@
+@utility anchor-name-* {
+  anchor-name: --value("none", [*]);
+}
+
+@utility anchor-scope-* {
+  anchor-scope: --value("none", "all", [*]);
+}
+
+@utility position-anchor-* {
+  position-anchor: --value("auto", "none", "normal", [*]);
+}
+
+@utility position-area-* {
+  position-area: --value("none", "top", "bottom", "left", "right", "center", "start", "end", [*]);
+}
+
+@utility position-try-* {
+  position-try-fallbacks: --value(
+    "none",
+    "flip-block",
+    "flip-inline",
+    "flip-start",
+    "flip-x",
+    "flip-y",
+    [*]
+  );
+}
+
+@utility position-try-flip-all {
+  position-try-fallbacks:
+    flip-block,
+    flip-inline,
+    flip-block flip-inline;
+}
+
+@utility position-try-order-* {
+  position-try-order: --value(
+    "normal",
+    "most-width",
+    "most-height",
+    "most-block-size",
+    "most-inline-size",
+    [*]
+  );
+}
+
+/* only the singular `anchor-*` keywords are baseline */
+@utility position-visibility-* {
+  position-visibility: --value("always", "anchor-valid", "anchor-visible", "no-overflow", [*]);
+}
+
+@utility self-anchor-center {
+  align-self: anchor-center;
+}
+
+@utility justify-self-anchor-center {
+  justify-self: anchor-center;
+}

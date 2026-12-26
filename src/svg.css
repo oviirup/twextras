@@ -21,3 +21,7 @@
 @utility stroke-dashoffset-* {
   stroke-dashoffset: --value([*]);
 }
+
+@utility baseline-shift-* {
+  baseline-shift: --value("sub", "super", [*]);
+}
