@@ -4,7 +4,7 @@ import { validators as v } from "cn/config";
 const isArbitrary = [v.isArbitraryValue, v.isArbitraryVariable];
 
 export const classGroups: Record<string, ReadonlyArray<ClassGroupDef>> = {
-  drag: [{ drag: ["none", "element", "auto"] }],
+  drag: [{ drag: ["none", "element", "auto", ...isArbitrary] }],
   stroke: [{ stroke: [v.isInteger, ...isArbitrary] }],
   strokeDasharray: [{ "stroke-dasharray": isArbitrary }],
   strokeDashoffset: [{ "stroke-dashoffset": isArbitrary }],
