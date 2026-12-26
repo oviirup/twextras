@@ -1,5 +1,15 @@
 # twextras
 
+## 3.1.0
+
+### Minor Changes
+
+- [`304e3d5`](https://github.com/oviirup/twextras/commit/304e3d5e143e716d65f15e14681e4f82c4419fd0) Thanks [@oviirup](https://github.com/oviirup)! - ✨ added modern css utilities: anchor positioning, scroll-driven animations, text and rendering
+  
+  - ✨ added `baseline-shift-*` svg utilities
+  - ✨ added `modal` and media state variants
+  - 🐛 fixed `drag-[<value>]` not generating any css
+
 ## 3.0.5
 
 ### Patch Changes
