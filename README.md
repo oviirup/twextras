@@ -26,7 +26,7 @@ To load a single plugin, import its entry instead, e.g. `@import "twextras/ancho
 | `twextras/drag`     | `-webkit-user-drag` utilities                                              |
 | `twextras/render`   | `content-visibility`, intrinsic size, scroll anchoring and print color     |
 | `twextras/slot`     | `slot-*` variant to target `data-slot` elements                            |
-| `twextras/svg`      | Stroke width, caps, joins, dashes and baseline shift                       |
+| `twextras/svg`      | Stroke utilities, baseline shift, vector effect and paint order            |
 | `twextras/text`     | Text box trim, stable wrapping, underline inset and hyphenation limits     |
 | `twextras/timeline` | Scroll-driven animations                                                   |
 | `twextras/variants` | `hocus`, `pressed`, `pseudo`, `modal`, media state and data state variants |

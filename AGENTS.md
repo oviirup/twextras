@@ -107,6 +107,10 @@ Use with `animate-in` or `animate-out`:
 |`stroke-dasharray-[<value>]`|`stroke-dasharray`|
 |`stroke-dashoffset-[<value>]`|`stroke-dashoffset`|
 |`baseline-shift-{sub,super}`, `baseline-shift-[<value>]`|`baseline-shift`|
+|`vector-effect-{none,non-scaling-stroke}`, `vector-effect-[<value>]`|`vector-effect`|
+|`paint-order-{normal,fill,stroke,markers}`, `paint-order-[<value>]`|`paint-order`|
+
+`vector-effect-non-scaling-stroke` keeps the stroke width constant when the SVG scales. `paint-order-stroke` paints the stroke behind the fill.
 
 ```html
 <svg class="stroke-2 stroke-linecap-round stroke-linejoin-bevel">

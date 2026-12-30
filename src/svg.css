@@ -25,3 +25,11 @@
 @utility baseline-shift-* {
   baseline-shift: --value("sub", "super", [*]);
 }
+
+@utility vector-effect-* {
+  vector-effect: --value("none", "non-scaling-stroke", [*]);
+}
+
+@utility paint-order-* {
+  paint-order: --value("normal", "fill", "stroke", "markers", [*]);
+}

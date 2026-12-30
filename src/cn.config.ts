@@ -13,6 +13,8 @@ export const classGroups: Record<string, ReadonlyArray<ClassGroupDef>> = {
   strokeLinejoin: [{ "stroke-linejoin": ["round", "bevel", "miter"] }],
   strokeMiter: [{ "stroke-miter": [v.isInteger, ...isArbitrary] }],
   baselineShift: [{ "baseline-shift": ["sub", "super", ...isArbitrary] }],
+  vectorEffect: [{ "vector-effect": isAny }],
+  paintOrder: [{ "paint-order": isAny }],
   anchorName: [{ "anchor-name": isAny }],
   anchorScope: [{ "anchor-scope": isAny }],
   positionAnchor: [{ "position-anchor": isAny }],
