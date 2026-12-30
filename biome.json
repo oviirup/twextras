@@ -12,6 +12,7 @@
   "formatter": {
     "enabled": true,
     "useEditorconfig": true,
+    "includes": ["**", "!**/AGENTS.md", "!**/SKILL.md", "!**/.changeset/**"],
     "lineWidth": 100
   },
   "linter": {

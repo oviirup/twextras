@@ -61,22 +61,22 @@ Use with `animate-in` or `animate-out`:
 
 ## variants
 
-| Class                                                                 | Produces                                             |
-| --------------------------------------------------------------------- | ---------------------------------------------------- |
-| `hocus:`                                                              | `&:is(:hover, :focus-visible)`                       |
-| `pressed:`                                                            | `&:is(:active:hover)`                                |
-| `pseudo:`                                                             | `&::after, &::before`                                |
-| `data-open:`                                                          | matches `[data-open]` unless value is `"false"`      |
-| `data-closed:`                                                        | matches `[data-closed]` unless value is `"false"`    |
-| `data-checked:`                                                       | matches `[data-checked]` unless value is `"false"`   |
-| `data-unchecked:`                                                     | matches `[data-unchecked]` unless value is `"false"` |
-| `data-selected:`                                                      | matches `[data-selected]` unless value is `"false"`  |
-| `data-disabled:`                                                      | matches `[data-disabled]` unless value is `"false"`  |
-| `data-active:`                                                        | matches `[data-active]` unless value is `"false"`    |
-| `data-orientation-horizontal:`                                        | matches `[data-orientation="horizontal"]`            |
-| `data-orientation-vertical:`                                          | matches `[data-orientation="vertical"]`              |
-| `modal:`                                                              | `&:modal`                                            |
-| `playing:`, `paused:`, `seeking:`, `buffering:`, `stalled:`, `muted:` | matching media pseudo-class on `<video>` / `<audio>` |
+|Class|Produces|
+|-|-|
+|`hocus:`|`&:is(:hover, :focus-visible)`|
+|`pressed:`|`&:is(:active:hover)`|
+|`pseudo:`|`&::after, &::before`|
+|`data-open:`|matches `[data-open]` unless value is `"false"`|
+|`data-closed:`|matches `[data-closed]` unless value is `"false"`|
+|`data-checked:`|matches `[data-checked]` unless value is `"false"`|
+|`data-unchecked:`|matches `[data-unchecked]` unless value is `"false"`|
+|`data-selected:`|matches `[data-selected]` unless value is `"false"`|
+|`data-disabled:`|matches `[data-disabled]` unless value is `"false"`|
+|`data-active:`|matches `[data-active]` unless value is `"false"`|
+|`data-orientation-horizontal:`|matches `[data-orientation="horizontal"]`|
+|`data-orientation-vertical:`|matches `[data-orientation="vertical"]`|
+|`modal:`|`&:modal`|
+|`playing:`, `paused:`, `seeking:`, `buffering:`, `stalled:`, `muted:`|matching media pseudo-class on `<video>` / `<audio>`|
 
 ```html
 <button class="hocus:ring-2 pressed:scale-95 data-disabled:opacity-50"></button>
@@ -98,15 +98,15 @@ Use with `animate-in` or `animate-out`:
 
 ## svg
 
-| Class                                                              | Produces            |
-| ------------------------------------------------------------------ | ------------------- |
-| `stroke-<number>`, `stroke-[<length>]`                             | `stroke-width`      |
-| `stroke-miter-<number>`, `stroke-miter-[<value>]`                  | `stroke-miterlimit` |
-| `stroke-linecap-{round,butt,square}`, `stroke-linecap-[<value>]`   | `stroke-linecap`    |
-| `stroke-linejoin-{round,bevel,miter}`, `stroke-linejoin-[<value>]` | `stroke-linejoin`   |
-| `stroke-dasharray-[<value>]`                                       | `stroke-dasharray`  |
-| `stroke-dashoffset-[<value>]`                                      | `stroke-dashoffset` |
-| `baseline-shift-{sub,super}`, `baseline-shift-[<value>]`           | `baseline-shift`    |
+|Class|Produces|
+|-|-|
+|`stroke-<number>`, `stroke-[<length>]`|`stroke-width`|
+|`stroke-miter-<number>`, `stroke-miter-[<value>]`|`stroke-miterlimit`|
+|`stroke-linecap-{round,butt,square}`, `stroke-linecap-[<value>]`|`stroke-linecap`|
+|`stroke-linejoin-{round,bevel,miter}`, `stroke-linejoin-[<value>]`|`stroke-linejoin`|
+|`stroke-dasharray-[<value>]`|`stroke-dasharray`|
+|`stroke-dashoffset-[<value>]`|`stroke-dashoffset`|
+|`baseline-shift-{sub,super}`, `baseline-shift-[<value>]`|`baseline-shift`|
 
 ```html
 <svg class="stroke-2 stroke-linecap-round stroke-linejoin-bevel">
@@ -116,12 +116,12 @@ Use with `animate-in` or `animate-out`:
 
 ## drag
 
-| Class            | Produces                     |
-| ---------------- | ---------------------------- |
-| `drag-none`      | `-webkit-user-drag: none`    |
-| `drag-element`   | `-webkit-user-drag: element` |
-| `drag-auto`      | `-webkit-user-drag: auto`    |
-| `drag-[<value>]` | `-webkit-user-drag: <value>` |
+|Class|Produces|
+|-|-|
+|`drag-none`|`-webkit-user-drag: none`|
+|`drag-element`|`-webkit-user-drag: element`|
+|`drag-auto`|`-webkit-user-drag: auto`|
+|`drag-[<value>]`|`-webkit-user-drag: <value>`|
 
 ```html
 <img class="drag-none select-none" />
@@ -135,17 +135,17 @@ Custom names are dashed idents and need square brackets: `anchor-name-[--menu]`.
 
 ## anchor
 
-| Class                                                                                           | Produces                                                                  |
-| ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| `anchor-name-none`, `anchor-name-[--x]`                                                         | `anchor-name`                                                             |
-| `anchor-scope-{none,all}`, `anchor-scope-[--x]`                                                 | `anchor-scope`                                                            |
-| `position-anchor-{auto,none,normal}`, `position-anchor-[--x]`                                   | `position-anchor`                                                         |
-| `position-area-{none,top,bottom,left,right,center,start,end}`, `position-area-[<value>]`        | `position-area`                                                           |
-| `position-try-{none,flip-block,flip-inline,flip-start,flip-x,flip-y}`, `position-try-[<value>]` | `position-try-fallbacks`                                                  |
-| `position-try-flip-all`                                                                         | `position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline` |
-| `position-try-order-{normal,most-width,most-height,most-block-size,most-inline-size}`           | `position-try-order`                                                      |
-| `position-visibility-{always,anchor-valid,anchor-visible,no-overflow}`                          | `position-visibility`                                                     |
-| `{self,justify-self}-anchor-center`                                                             | `anchor-center` alignment                                                 |
+|Class|Produces|
+|-|-|
+|`anchor-name-none`, `anchor-name-[--x]`|`anchor-name`|
+|`anchor-scope-{none,all}`, `anchor-scope-[--x]`|`anchor-scope`|
+|`position-anchor-{auto,none,normal}`, `position-anchor-[--x]`|`position-anchor`|
+|`position-area-{none,top,bottom,left,right,center,start,end}`, `position-area-[<value>]`|`position-area`|
+|`position-try-{none,flip-block,flip-inline,flip-start,flip-x,flip-y}`, `position-try-[<value>]`|`position-try-fallbacks`|
+|`position-try-flip-all`|`position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline`|
+|`position-try-order-{normal,most-width,most-height,most-block-size,most-inline-size}`|`position-try-order`|
+|`position-visibility-{always,anchor-valid,anchor-visible,no-overflow}`|`position-visibility`|
+|`{self,justify-self}-anchor-center`|`anchor-center` alignment|
 
 `anchor()` and `anchor-size()` already work in core arbitrary values: `top-[anchor(bottom)]`, `w-[anchor-size(width)]`.
 
@@ -162,16 +162,16 @@ Anchor names must be unique per trigger, or limited with `anchor-scope-*` on a s
 
 ## timeline
 
-| Class                                                                                                         | Produces                                    |
-| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
-| `timeline-view`, `timeline-view-x`                                                                            | `animation-timeline: view()`, `view(x)`     |
-| `timeline-scroll`, `timeline-scroll-x`                                                                        | `animation-timeline: scroll()`, `scroll(x)` |
-| `timeline-{auto,none}`, `timeline-[<value>]`                                                                  | `animation-timeline`                        |
-| `timeline-scope-none`, `timeline-scope-[--x]`                                                                 | `timeline-scope`                            |
-| `animation-range-{normal,cover,contain,entry,exit,entry-crossing,exit-crossing}`, `animation-range-[<value>]` | `animation-range`                           |
-| `scroll-timeline-name-[--x]`, `scroll-timeline-axis-{block,inline,x,y}`                                       | named scroll timeline                       |
-| `view-timeline-name-[--x]`, `view-timeline-axis-{block,inline,x,y}`                                           | named view timeline                         |
-| `view-timeline-inset-<n>`, `view-timeline-inset-auto`, `view-timeline-inset-[<value>]`                        | `view-timeline-inset`; number uses spacing  |
+|Class|Produces|
+|-|-|
+|`timeline-view`, `timeline-view-x`|`animation-timeline: view()`, `view(x)`|
+|`timeline-scroll`, `timeline-scroll-x`|`animation-timeline: scroll()`, `scroll(x)`|
+|`timeline-{auto,none}`, `timeline-[<value>]`|`animation-timeline`|
+|`timeline-scope-none`, `timeline-scope-[--x]`|`timeline-scope`|
+|`animation-range-{normal,cover,contain,entry,exit,entry-crossing,exit-crossing}`, `animation-range-[<value>]`|`animation-range`|
+|`scroll-timeline-name-[--x]`, `scroll-timeline-axis-{block,inline,x,y}`|named scroll timeline|
+|`view-timeline-name-[--x]`, `view-timeline-axis-{block,inline,x,y}`|named view timeline|
+|`view-timeline-inset-<n>`, `view-timeline-inset-auto`, `view-timeline-inset-[<value>]`|`view-timeline-inset`; number uses spacing|
 
 ```html
 <div
@@ -183,16 +183,16 @@ Put the same variants on `animate-*`, `timeline-*`, and `animation-range-*`. The
 
 ## text
 
-| Class                                                                         | Produces                                     |
-| ----------------------------------------------------------------------------- | -------------------------------------------- |
-| `trim-{none,both,start,end}`                                                  | `text-box-trim`                              |
-| `text-box-edge-{auto,text}`, `text-box-edge-[<value>]`                        | `text-box-edge`                              |
-| `text-box-edge-cap`, `text-box-edge-ex`                                       | `cap alphabetic`, `ex alphabetic`            |
-| `text-stable`                                                                 | `text-wrap: stable`                          |
-| `text-autospace-{normal,no-autospace}`                                        | `text-autospace`                             |
-| `decoration-inset-<n>`, `decoration-inset-auto`, `decoration-inset-[<value>]` | `text-decoration-inset`; number uses spacing |
-| `hyphenate-limit-<n>`, `hyphenate-limit-auto`, `hyphenate-limit-[6_3_2]`      | `hyphenate-limit-chars`                      |
-| `font-size-adjust-<n>`, `font-size-adjust-{none,from-font}`                   | `font-size-adjust`                           |
+|Class|Produces|
+|-|-|
+|`trim-{none,both,start,end}`|`text-box-trim`|
+|`text-box-edge-{auto,text}`, `text-box-edge-[<value>]`|`text-box-edge`|
+|`text-box-edge-cap`, `text-box-edge-ex`|`cap alphabetic`, `ex alphabetic`|
+|`text-stable`|`text-wrap: stable`|
+|`text-autospace-{normal,no-autospace}`|`text-autospace`|
+|`decoration-inset-<n>`, `decoration-inset-auto`, `decoration-inset-[<value>]`|`text-decoration-inset`; number uses spacing|
+|`hyphenate-limit-<n>`, `hyphenate-limit-auto`, `hyphenate-limit-[6_3_2]`|`hyphenate-limit-chars`|
+|`font-size-adjust-<n>`, `font-size-adjust-{none,from-font}`|`font-size-adjust`|
 
 ```html
 <button class="trim-both text-box-edge-cap px-4 py-3">Optically centered</button>
@@ -200,13 +200,13 @@ Put the same variants on `animate-*`, `timeline-*`, and `animation-range-*`. The
 
 ## render
 
-| Class                                                                   | Produces                                      |
-| ----------------------------------------------------------------------- | --------------------------------------------- |
-| `content-visibility-{auto,hidden,visible}`                              | `content-visibility`                          |
-| `intrinsic-size-<n>`, `intrinsic-size-none`, `intrinsic-size-[<value>]` | `contain-intrinsic-size`; number uses spacing |
-| `intrinsic-size-auto-<n>`, `intrinsic-size-auto-[<length>]`             | `contain-intrinsic-size: auto <size>`         |
-| `overflow-anchor-{auto,none}`                                           | `overflow-anchor`                             |
-| `print-color-adjust-{exact,economy}`                                    | `print-color-adjust`                          |
+|Class|Produces|
+|-|-|
+|`content-visibility-{auto,hidden,visible}`|`content-visibility`|
+|`intrinsic-size-<n>`, `intrinsic-size-none`, `intrinsic-size-[<value>]`|`contain-intrinsic-size`; number uses spacing|
+|`intrinsic-size-auto-<n>`, `intrinsic-size-auto-[<length>]`|`contain-intrinsic-size: auto <size>`|
+|`overflow-anchor-{auto,none}`|`overflow-anchor`|
+|`print-color-adjust-{exact,economy}`|`print-color-adjust`|
 
 ```html
 <section class="content-visibility-auto intrinsic-size-auto-125"></section>
