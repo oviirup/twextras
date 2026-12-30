@@ -1,5 +1,11 @@
 # twextras
 
+## 3.1.1
+
+### Patch Changes
+
+- [`2bfde41`](https://github.com/oviirup/twextras/commit/2bfde41dbbc24ea0cc73c58f81ede5a374ee7713) Thanks [@oviirup](https://github.com/oviirup)! - ✨ added `vector-effect-*` and `paint-order-*` svg utilities
+
 ## 3.1.0
 
 ### Minor Changes
